@@ -1,5 +1,7 @@
 # SLM 모델 조사 보고서
 
+> **이 레포는 [chrisryugj/coursework](https://github.com/chrisryugj/coursework)의 `slm-model-report/`로 옮겼습니다.** 이후 갱신은 그곳에서 합니다.
+
 AI 전문인재 과정 · Day 1 · Assignment 01
 
 - **수강생 소속**: 서울특별시 광진구
